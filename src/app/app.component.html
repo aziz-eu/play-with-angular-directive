@@ -5,7 +5,5 @@
 
   <app-auth />
 
-  <ng-template appAuth="admin">
-    <p>Show to Admin</p>
-  </ng-template>
+  <p *appAuth="'admin'">Show to Admin</p>
 </main>

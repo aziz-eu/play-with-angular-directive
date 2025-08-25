@@ -21,7 +21,6 @@ export class AuthDirective {
 
   constructor() {
     effect(() => {
-      console.log('OK');
       if (this.userType() === this.authService.activePermission()) {
         this.viewContainerRef.createEmbeddedView(this.tepmpateRef);
       } else {
