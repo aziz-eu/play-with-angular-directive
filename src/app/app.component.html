@@ -5,5 +5,7 @@
 
   <app-auth />
 
-  <p *appAuth="'admin'">Show to Admin</p>
+  <p *appAuth="'admin'" class="protected-content admin">Show to Admin</p>
+  <p *appAuth="'user'" class="protected-content unauthorized">Show to user</p>
+  <p *appAuth="'guest'" class="protected-content authorized">Show to Guest</p>
 </main>
